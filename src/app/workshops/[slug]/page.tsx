@@ -107,8 +107,8 @@ export default async function WorkshopPage({ params }: PageProps<"/workshops/[sl
 
           <aside className="lg:col-span-4 lg:col-start-9">
             {w.posterImage && (
-              <div className="relative mb-10 aspect-[4/5] overflow-hidden bg-surface-100">
-                <Image src={w.posterImage} alt={`${w.title} poster`} fill sizes="(min-width:1024px) 360px, 100vw" className="object-cover" />
+              <div className="mb-10 overflow-hidden bg-surface-100">
+                <Image src={w.posterImage} alt={`${w.title} poster`} width={800} height={1000} sizes="(min-width:1024px) 360px, 100vw" className="h-auto w-full" />
               </div>
             )}
             {w.targetAudience && (
@@ -132,6 +132,7 @@ export default async function WorkshopPage({ params }: PageProps<"/workshops/[sl
           <div>
             <h2 className="text-[28px] leading-tight">Register for this workshop</h2>
             <p className="mt-2 text-white/75">Places are limited and confirmed in order of registration.</p>
+            <p className="mt-1 text-[15px] text-white/75">Workshops run in parallel. Please register for one workshop only.</p>
           </div>
           {workshopFormUrl(w) ? (
             <FormLink

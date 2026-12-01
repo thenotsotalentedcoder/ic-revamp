@@ -14,7 +14,7 @@ export default async function WorkshopsPage() {
     <>
       <PageHeader
         title="Workshops"
-        intro="Hands-on sessions that run alongside the paper presentations. Places are limited; each workshop has its own registration form."
+        intro="Hands-on sessions that run alongside the paper presentations. Places are limited; each workshop has its own registration form. Workshops run in parallel, so please register for one workshop only."
         crumbs={[
           { label: "Programme", href: "/schedule" },
           { label: "Workshops", href: "/workshops" },

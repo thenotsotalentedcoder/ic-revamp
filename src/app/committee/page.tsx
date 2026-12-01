@@ -4,11 +4,11 @@ import { Container, PageHeader } from "@/components/ui";
 
 export const metadata: Metadata = {
   title: "Committees",
-  description: "Organising, technical programme and supporting committees of iCONICS’26.",
+  description: "Organising, conference program and supporting committees of iCONICS’26.",
 };
 
 const PRIMARY = ["Organizing Committee", "Technical Program Committee", "IEEE Coordination Committee", "Publications Committee"];
-const pretty = (s: string) => s.replace("Organizing", "Organising").replace("Program ", "Programme ");
+const pretty = (s: string) => (s === "Technical Program Committee" ? "Conference Program Committee" : s.replace("Organizing", "Organising").replace("Program ", "Programme "));
 
 function Member({ m }: { m: CommitteeMember }) {
   return (

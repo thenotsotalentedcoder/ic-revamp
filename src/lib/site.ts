@@ -17,7 +17,7 @@ export const CONFERENCE = {
   registrationOpen: true,
   email: "iconicscontact@neduet.edu.pk",
   secretaryEmail: "secretaryiconics@neduet.edu.pk",
-  phone: "+92 21 99261261-68, ext. 2399, 2385",
+  phone: "+92 21 99261261-68, ext. 2399",
   phoneHref: "tel:+922199261261",
   paperDesk: "https://paperdesk.neduet.edu.pk/",
   mapUrl: "https://maps.google.com/?q=NED+University+of+Engineering+and+Technology+Karachi",
@@ -39,7 +39,7 @@ export const NAV: NavGroup[] = [
     items: [
       { label: "About iCONICS", href: "/about", description: "The conference, its scope and its hosts" },
       { label: "Previous conferences", href: "/previous-conferences", description: "2016 to 2024, speakers and proceedings" },
-      { label: "Committees", href: "/committee", description: "Organising and technical programme committees" },
+      { label: "Committees", href: "/committee", description: "Organising and conference program committees" },
       { label: "Reviewers", href: "/reviewers", description: "Technical reviewers for iCONICS’26" },
     ],
   },

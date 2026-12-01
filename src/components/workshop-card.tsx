@@ -28,9 +28,9 @@ export function WorkshopCard({ w, onDark = false, priority = false }: { w: Works
   return (
     <article className="flex flex-col">
       <Link href={`/workshops/${w.slug}`} className="group block" aria-label={`${w.title}: workshop details`}>
-        <div className={`relative aspect-[4/5] overflow-hidden ${onDark ? "bg-navy-900 shadow-[0_0_0_1px_rgba(255,255,255,0.12)]" : "bg-navy-950"}`}>
+        <div className={`relative aspect-[375/530] overflow-hidden ${onDark ? "bg-navy-900 shadow-[0_0_0_1px_rgba(255,255,255,0.12)]" : "bg-navy-950"}`}>
           {w.posterImage ? (
-            <Image src={w.posterImage} alt={`${w.title} poster`} fill priority={priority} sizes="(min-width:1024px) 360px, (min-width:640px) 45vw, 90vw" className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.02]" />
+            <Image src={w.posterImage} alt={`${w.title} poster`} fill priority={priority} sizes="(min-width:1024px) 360px, (min-width:640px) 45vw, 90vw" className="object-contain transition-transform duration-500 ease-out group-hover:scale-[1.02]" />
           ) : (
             <div className="absolute inset-0 flex flex-col justify-between p-7 text-white">
               <div className="flex items-center justify-between text-[13px] text-white/60">
